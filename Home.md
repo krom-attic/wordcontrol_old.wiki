@@ -4,4 +4,5 @@ Welcome to the Wordcontrol wiki!
 ## Use cases
 [[UC1 Dictionary data edit]]
 ## Templates
+[[Use case group template]]
 [[Use case template]]
