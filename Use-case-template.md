@@ -1,17 +1,17 @@
-> [[Role:]]  
-> Goal:  
-> Value:  
+`[[Role:]]  `  
+`Goal:  `  
+`Value:  `  
 
-> Pre-conditions:
-
-
-> Steps:
+`Pre-conditions:  `  
 
 
-> Post-conditions:
+`Steps:  `  
 
 
-> Alternative steps:  
+`Post-conditions:  `  
 
 
-> Included scenarios:
+`Alternative steps:  `  
+
+
+`Included scenarios:  `  
