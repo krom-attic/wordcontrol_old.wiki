@@ -1,6 +1,7 @@
+#Dictionary data edit
+
 [[Role: Dictionary editor]]  
 Goal: Edit dictionary data  
-Value: To keep it up to date  
 
 Pre-conditions:  
 User must be logged in
