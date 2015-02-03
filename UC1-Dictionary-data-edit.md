@@ -2,13 +2,13 @@ Role: Dictionary editor
 Goal: Edit dictionary data  
 Value: To keep it up to date  
 
-Pre-conditions:
+Pre-conditions:  
 User must be logged in
 
-Steps:
+Steps:  
 1. Perform any of the included scenarios
 
-Post-conditions:
+Post-conditions:  
 ???После выполнения операций должно появляться сообщение с результатом выполнения.
 
 Included scenarios:
