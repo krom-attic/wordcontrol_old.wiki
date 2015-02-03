@@ -11,7 +11,7 @@ Steps:
 Post-conditions:  
 ???После выполнения операций должно появляться сообщение с результатом выполнения.
 
-Included scenarios:
+Included scenarios:  
 [[UC1-A Add a word]]  
 [[UC1-B Edit a word]]  
 ??[[UC1-C Редактирование лексемы]]  
