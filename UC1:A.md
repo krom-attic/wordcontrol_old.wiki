@@ -9,4 +9,4 @@ Extends: [[UC1]]
 ## Alternative scenarios:  
 ### A. Use an existing lexeme  
 1. User searches for a lexeme https://github.com/kromkrom/wordcontrol/issues/16  
-2. User selects a lexeme (-> 2) or not (-> 1)  
+2. User selects a lexeme (> 2) or not (> 1)  
