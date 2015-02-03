@@ -1,4 +1,4 @@
-Role: [[Dictionary editor]]  
+[[Role: Dictionary editor]]  
 Goal: Edit dictionary data  
 Value: To keep it up to date  
 
