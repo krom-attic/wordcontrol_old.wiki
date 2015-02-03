@@ -1,0 +1,1 @@
+Any person who can edit a dictionary
