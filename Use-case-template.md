@@ -1,4 +1,4 @@
-Role:  
+[[Role:]]  
 Goal:  
 Value:  
 
@@ -9,6 +9,9 @@ Steps:
 
 
 Post-conditions:
+
+
+Alternative steps:  
 
 
 Included scenarios:
