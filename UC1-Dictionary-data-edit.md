@@ -20,4 +20,4 @@ Included scenarios:
 [[UC1:F Delete a translation]]  
 [[UC1:G Mass translation addition]]  
 [[UC1:H Mass word addition]]  
-??[[UC1:J Words import via file upload]]  
+[[UC1:J]] Mass data import via file upload  
