@@ -1,6 +1,4 @@
-[[Role: Dictionary editor]]  
-Goal: To add a new word the dictionary  
-Value: To enhance a dictionary  
+# Add a word
 
 Steps:  
 1. User enters lexeme data  
