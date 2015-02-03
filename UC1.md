@@ -1,4 +1,4 @@
-#Dictionary data edit
+# Dictionary data edit  
 [[Role: Dictionary editor]]  
 Goal: Edit dictionary data  
 
