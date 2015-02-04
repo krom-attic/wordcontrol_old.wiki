@@ -14,4 +14,4 @@ Extends: [[UC1]]
 
 3> System displays a list of errors, detected in file (=> END)  
 
-[[UC1:J Tests]]
+[[UC1_J Tests]]
