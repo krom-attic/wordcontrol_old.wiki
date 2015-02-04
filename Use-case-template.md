@@ -2,10 +2,10 @@
 `Extends: [[...]]  `
 
 `## MAIN SCENARIO TITLE  `  
-`1   `
+`1.   `
 
 `## Alternative scenarios  `  
 `### A. ALT SCENARIO TITLE  `  
-`1>   `
+`Instead of N.   `
 
 `[[USECASE Tests]]  `
