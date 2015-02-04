@@ -1,12 +1,12 @@
-`# USECASE GROUP TITLE  `  
+`# USECASE GROUP TITLE`  
 `[[Role:]]  `  
 `Goal:  `   
 
-`## Pre-conditions:  `  
+`## Pre-conditions`  
 `* `
 
-`## Included scenarios:  `  
+`## Included scenarios`  
 `* `
 
-`## Post-conditions:  `  
+`## Post-conditions`  
 `* `
