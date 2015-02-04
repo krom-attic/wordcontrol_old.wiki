@@ -1,5 +1,5 @@
 # View dictionary data
-[[Role: Everybody]]
+[[Role: Everybody]]  
 Goal: To get information from the dictionary
 
 ## Pre-conditions:
