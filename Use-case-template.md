@@ -8,4 +8,4 @@
 `### A. ALT SCENARIO TITLE  `  
 `1>   `
 
-`[[USECASE TESTS]]  `
+`[[USECASE Tests]]  `
