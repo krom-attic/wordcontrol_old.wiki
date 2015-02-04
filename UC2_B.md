@@ -7,7 +7,7 @@ Extends: [[UC2]]
 
 ## Alternative scenarios
 ### A. Search for translations of a particular word
-Instead of 1.
+Instead of 1.  
 1. User selects a word (lexeme) as a template for filter criteria (=> 2)
 
 [[UC2_B tests]]
