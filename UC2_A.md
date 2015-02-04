@@ -2,7 +2,7 @@
 Extends: [[UC2]]
 
 ## MAIN SCENARIO TITLE
-1 User enters filter criteria https://github.com/kromkrom/wordcontrol/issues/16
+1 User enters filter criteria https://github.com/kromkrom/wordcontrol/issues/16  
 2 System presents words (lexemes) matching filter criteria https://github.com/kromkrom/wordcontrol/issues/34
 
 ## Alternative scenarios
