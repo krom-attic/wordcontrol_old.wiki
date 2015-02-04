@@ -4,7 +4,7 @@
 `## MAIN SCENARIO TITLE  `  
 `1   `
 
-`## Alternative scenarios:  `  
+`## Alternative scenarios  `  
 `### A. ALT SCENARIO TITLE  `  
 `1>   `
 
