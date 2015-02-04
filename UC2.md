@@ -2,12 +2,12 @@
 [[Role: Everybody]]  
 Goal: To get information from the dictionary
 
-## Pre-conditions:
+## Pre-conditions
 None
 
-## Included scenarios:
+## Included scenarios
 * [[UC2_A]] List lexemes
 * [[UC2_B]] Find translations
 
-## Post-conditions:
+## Post-conditions
 None
