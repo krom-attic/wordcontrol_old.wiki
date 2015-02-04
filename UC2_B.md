@@ -10,4 +10,4 @@ Extends: [[UC2]]
 Instead of 1.  
 1. User selects a word (lexeme) as a template for filter criteria (=> 2) https://github.com/kromkrom/wordcontrol/issues/33
 
-[[UC2_B tests]]
+[[UC2_B Tests]]
