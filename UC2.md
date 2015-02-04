@@ -6,8 +6,8 @@ Goal: To get information from the dictionary
 None
 
 ## Included scenarios
-* [[UC2_A]] List lexemes
-* [[UC2_B]] Find translations
+* [[UC2_A]] List words
+* [[UC2_B]] List translations
 
 ## Post-conditions
 None
