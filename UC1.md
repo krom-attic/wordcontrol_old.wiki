@@ -6,8 +6,8 @@ Goal: Edit dictionary data
 User must be logged in
 
 ## Included scenarios:  
-[[UC1:A]] Add a word  
-[[UC1:B Edit a word]] https://github.com/kromkrom/wordcontrol/issues/105  
+* [[UC1:A]] Add a word
+* [[UC1:B Edit a word]] https://github.com/kromkrom/wordcontrol/issues/105
 ??[[UC1:C Редактирование лексемы]] https://github.com/kromkrom/wordcontrol/issues/106  
 [[UC1:D Delete a word]]  
 [[UC1:E Add a translation]]  
