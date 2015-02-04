@@ -11,7 +11,7 @@ Extends: [[UC1]]
 ## Alternative scenarios:  
 ### A. Parsed term isn't present in the dictionary
 ### B. Parse result contains invalid data
-
-3> System displays a list of errors, detected in file (=> END)  
+Instead of 3:  
+System displays a list of errors, detected in file (=> END)  
 
 [[UC1_J Tests]]
