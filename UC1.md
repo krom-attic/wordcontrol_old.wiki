@@ -6,15 +6,15 @@ Goal: Edit dictionary data
 User must be logged in
 
 ## Included scenarios:  
-* [[UC1:A]] Add a word
-* [[UC1:B Edit a word]] https://github.com/kromkrom/wordcontrol/issues/105
-* ??[[UC1:C]] Редактирование лексемы https://github.com/kromkrom/wordcontrol/issues/106
-* [[UC1:D]] Delete a word
-* [[UC1:E]] Add a translation
-* [[UC1:F]] Delete a translation
-* [[UC1:G]] Mass translation addition
-* [[UC1:H]] Mass word addition
-* [[UC1:J]] Mass data import via file upload
+* [[UC1_A]] Add a word
+* [[UC1_B Edit a word]] https://github.com/kromkrom/wordcontrol/issues/105
+* ??[[UC1_C]] Редактирование лексемы https://github.com/kromkrom/wordcontrol/issues/106
+* [[UC1_D]] Delete a word
+* [[UC1_E]] Add a translation
+* [[UC1_F]] Delete a translation
+* [[UC1_G]] Mass translation addition
+* [[UC1_H]] Mass word addition
+* [[UC1_J]] Mass data import via file upload
 
 ## Post-conditions:  
 ???После выполнения операций должно появляться сообщение с результатом выполнения.
