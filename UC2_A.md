@@ -8,4 +8,4 @@ Extends: [[UC2]]
 ## Alternative scenarios
 
 
-[[UC2_A tests]]
+[[UC2_A Tests]]
