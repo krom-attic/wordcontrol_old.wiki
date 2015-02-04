@@ -8,6 +8,6 @@ Extends: [[UC1]]
 
 ## Alternative scenarios:  
 ### A. Use an existing lexeme
-In place of 1.  
+Instead of 1.  
 1. User searches for a lexeme https://github.com/kromkrom/wordcontrol/issues/16  
 2. User selects a lexeme (=> 2) or not (=> 1)  
