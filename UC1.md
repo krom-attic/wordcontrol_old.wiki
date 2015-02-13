@@ -2,10 +2,10 @@
 [[Role: Dictionary editor]]  
 Goal: Edit dictionary data  
 
-## Pre-conditions:  
+## Pre-conditions
 User must be logged in
 
-## Included scenarios:  
+## Included scenarios
 * [[UC1_A]] Add a word
 * [[UC1_B Edit a word]] https://github.com/kromkrom/wordcontrol/issues/105
 * ??[[UC1_C]] Редактирование лексемы https://github.com/kromkrom/wordcontrol/issues/106
@@ -16,5 +16,8 @@ User must be logged in
 * [[UC1_H]] Mass word addition
 * [[UC1_J]] Mass data import via file upload
 
-## Post-conditions:  
-???После выполнения операций должно появляться сообщение с результатом выполнения.
+## Common steps
+* System logs every dictionary change
+* System displays a message with the operation's result
+
+## Post-conditions
