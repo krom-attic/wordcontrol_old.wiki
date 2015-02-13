@@ -8,5 +8,8 @@
 `## Included scenarios`  
 `* `
 
+`## Common steps
+`* `
+
 `## Post-conditions`  
 `* `
