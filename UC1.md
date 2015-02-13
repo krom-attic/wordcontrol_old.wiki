@@ -10,7 +10,7 @@ Name | Caption | Status
 -----|---------|-------
 [[UC1_A]] | Add a word |
 [[UC1_B]] | Edit a word | [Proposed] (https://github.com/kromkrom/wordcontrol//issues/105)
-[[UC1_C]] | ??Редактирование лексемы | [Proposed] (https://github.com/kromkrom/wordcontrol/issues/106)
+[[UC1_C]] | ??Edit a lexeme | [Proposed] (https://github.com/kromkrom/wordcontrol/issues/106)
 [[UC1_D]] | Delete a word |
 [[UC1_E]] | Add a translation | [Proposed] (https://github.com/kromkrom/wordcontrol/issues/45)
 [[UC1_F]] | Delete a translation | [Proposed] (https://github.com/kromkrom/wordcontrol/issues/107)
