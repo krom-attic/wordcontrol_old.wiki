@@ -7,7 +7,11 @@ Extends: [[UC1]]
 
 ## Alternative scenarios
 ### A. Deleted wordform is the last of a lexeme
-After 2:
-3. System deletes the lexeme
+After 1:  
+1. System marks the lexeme as deleted (=> 2.)
+
+### B. Lexeme to be deleted has some relations
+Instead of A1:
+1. System interrupts the deletion (=> END)
 
 [[UC1_D Tests]]
