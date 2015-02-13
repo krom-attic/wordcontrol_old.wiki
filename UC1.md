@@ -6,15 +6,17 @@ Goal: Edit dictionary data
 User must be logged in
 
 ## Included scenarios
-* [[UC1_A]] Add a word
-* [[UC1_B]] Edit a word https://github.com/kromkrom/wordcontrol/issues/105
-* ??[[UC1_C]] Редактирование лексемы https://github.com/kromkrom/wordcontrol/issues/106
-* [[UC1_D]] Delete a word
-* [[UC1_E]] Add a translation https://github.com/kromkrom/wordcontrol/issues/45
-* [[UC1_F]] Delete a translation https://github.com/kromkrom/wordcontrol/issues/107
-* [[UC1_G]] Mass translation addition https://github.com/kromkrom/wordcontrol/issues/54
-* [[UC1_H]] Mass word addition https://github.com/kromkrom/wordcontrol/issues/53
-* [[UC1_J]] Mass data import via file upload
+Name | Caption | Proposal
+-----|---------|---------
+[[UC1_A]] | Add a word |
+[[UC1_B]] | Edit a word | https://github.com/kromkrom/wordcontrol/issues/105
+[[UC1_C]] | ??Редактирование лексемы | https://github.com/kromkrom/wordcontrol/issues/106
+[[UC1_D]] | Delete a word |
+[[UC1_E]] | Add a translation | https://github.com/kromkrom/wordcontrol/issues/45
+[[UC1_F]] | Delete a translation | https://github.com/kromkrom/wordcontrol/issues/107
+[[UC1_G]] | Mass translation addition | https://github.com/kromkrom/wordcontrol/issues/54
+[[UC1_H]] | Mass word addition | https://github.com/kromkrom/wordcontrol/issues/53
+[[UC1_J]] | Mass data import via file upload |
 
 ## Common steps
 * System logs every dictionary change
