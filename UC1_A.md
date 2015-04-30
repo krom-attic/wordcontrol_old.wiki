@@ -1,10 +1,9 @@
 # Add a word
 Extends: [[UC1]]
 
-## Create a new lexeme and a new wordform  
-1. User enters lexeme data  
-2. User enters wordform data and submits lexeme + wordform data  
-3. System saves entered data https://github.com/kromkrom/wordcontrol/issues/17  
+## Create a new word
+1. User enters wordform data and submits lexeme + wordform data   
+2. System saves the lexeme entry and logs the change
 
 ## Alternative scenarios:  
 ### A. Use an existing lexeme
