@@ -6,6 +6,6 @@ Extends: [[UC2]]
 2. System displays list of words (lexemes) matching filter criteria
 
 ## Alternative scenarios
-
+### A. Show translations within the results
 
 [[UC2_A Tests]]
