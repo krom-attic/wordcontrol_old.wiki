@@ -1,0 +1,1 @@
+Languages are designated and ordered by ISO 639-3 code (https://en.wikipedia.org/wiki/List_of_ISO_639-3_codes)
