@@ -6,6 +6,10 @@ Welcome to the Wordcontrol wiki!
 * [[UC1]] Edit dictionary data
 * [[UC2]] View dictionary data
 
+## Other
+* [[Roles]]
+* [[Entities]]
+
 ## Templates
 [[Use case group template]]  
 [[Use case template]]
