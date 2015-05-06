@@ -7,7 +7,7 @@ None
 
 ## Included scenarios
 * [[UC2_A]] List words
-* [[UC2_B]] List translations
+* [[UC2_B]] Show lexeme entry details
 
 ## Post-conditions
 None
