@@ -2,8 +2,8 @@
 Extends: [[UC2]]
 
 ## View a list of words in the dictionary
-1 User enters filter criteria https://github.com/kromkrom/wordcontrol/issues/16  
-2 System presents words (lexemes) matching filter criteria https://github.com/kromkrom/wordcontrol/issues/34
+1 User enters filter criteria: [[Lexeme entry filter criteria]]
+2 System displays list of words (lexemes) matching filter criteria
 
 ## Alternative scenarios
 
