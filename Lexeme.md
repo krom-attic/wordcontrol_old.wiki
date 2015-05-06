@@ -1,0 +1,3 @@
+Attributes:
+* Syntactic category
+* Language
