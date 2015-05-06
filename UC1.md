@@ -16,8 +16,8 @@ Name | Caption | Status
 [[UC1_B]] | Edit a word |
 [[UC1_C]] | Create a dictionary |
 [[UC1_D]] | Delete a word |
-[[UC1_E]] |   | [Proposed](https://github.com/kromkrom/wordcontrol/issues/45)
-[[UC1_F]] |   | [Proposed](https://github.com/kromkrom/wordcontrol/issues/107)
-[[UC1_G]] |   | [Proposed](https://github.com/kromkrom/wordcontrol/issues/54)
-[[UC1_H]] |   | [Proposed](https://github.com/kromkrom/wordcontrol/issues/53)
+[[UC1_E]] |   | 
+[[UC1_F]] |   | 
+[[UC1_G]] |   | 
+[[UC1_H]] | Mass word addition | 
 [[UC1_J]] | Mass data import via file upload |
