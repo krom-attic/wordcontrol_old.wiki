@@ -20,4 +20,4 @@ Name | Caption | Status
 [[UC1_F]] |   | 
 [[UC1_G]] |   | 
 [[UC1_H]] | Mass word addition | 
-[[UC1_J]] | Mass data import via file upload |
+[[UC1_J]] | Mass data import via file upload | Detached
