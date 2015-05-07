@@ -15,7 +15,7 @@ Name | Caption | Status
 [[UC1_A]] | Add a word |
 [[UC1_B]] | Edit a word |
 [[UC1_C]] | Create a dictionary |
-[[UC1_D]] | Delete a word |
+[[UC1_D]] | Delete a word | Proposed
 [[UC1_E]] |   | 
 [[UC1_F]] |   | 
 [[UC1_G]] |   | 
