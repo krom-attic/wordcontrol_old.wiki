@@ -4,7 +4,7 @@ Goal: Edit dictionary data
 
 ## Common steps
 * User starts any of UC1_* scenarios
-* System checks if user has permissions: [[UC0_A]]
+* System checks if user has permissions: [[UC0_B]]
 * > Scenario
 * System logs every dictionary change
 * System displays a message with the operation's result
