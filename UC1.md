@@ -12,12 +12,12 @@ Goal: Edit dictionary data
 ## Scenarios
 Name | Caption | Status
 -----|---------|-------
-[[UC1_A]] | Add a word |
-[[UC1_B]] | Edit a word |
+[[UC1_A]] | Add an entry |
+[[UC1_B]] | Edit an entry |
 [[UC1_C]] | Create a dictionary |
 [[UC1_D]] | Delete a word | Proposed
 [[UC1_E]] |   | 
 [[UC1_F]] |   | 
 [[UC1_G]] |   | 
-[[UC1_H]] | Mass word addition | 
+[[UC1_H]] | Mass entry addition | 
 [[UC1_J]] | Mass data import via file upload | Detached
