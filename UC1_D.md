@@ -1,11 +1,11 @@
-# Delete a word
+# Delete an entry
 Extends: [[UC1]]
 
-## Delete a wordform
-1. User selects a word to delete
-2. System marks word as deleted
+## Delete an entry
+1. User selects an entry to delete
+2. System marks entry as deleted
 
 ## Alternative scenarios
-### A. Lexeme to be deleted has some relations
+### A. Lexical item to be deleted has some relations
 
 [[UC1_D Tests]]
