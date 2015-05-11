@@ -5,6 +5,7 @@ Welcome to the Wordcontrol wiki!
 * [[UC0]] General technical use cases
 * [[UC1]] Edit dictionary data
 * [[UC2]] View dictionary data
+* [[UC3]] Dictionary management
 
 ## Other
 * [[Roles]]
