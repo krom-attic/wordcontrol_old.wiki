@@ -6,7 +6,7 @@ Goal: To get information from the dictionary
 None
 
 ## Included scenarios
-* [[UC2_A]] List words
+* [[UC2_A]] List entries
 * [[UC2_B]] Show lexeme entry details
 
 ## Post-conditions
