@@ -2,8 +2,9 @@
 Extends: [[UC1]]
 
 ## Delete an entry
+1. User must be a [[Role: Dictionary editor]]
 1. User selects an entry to delete
-2. System marks entry as deleted
+1. System marks entry as deleted
 
 ## Alternative scenarios
 ### A. Lexical item to be deleted has some relations
