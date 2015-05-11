@@ -1,4 +1,5 @@
-Forms field contains all wordforms of a lexeme. It is split up every time a lexeme entry is saved and every wordform is saved as a separate object.
+Wordforms are generally reasonable for lexical items, represented by a single lexeme.  
+Forms field contains all wordforms of a lexeme. It is split up every time a lexical item is saved and every wordform is saved as a separate object.
 
 Syntax:
 
