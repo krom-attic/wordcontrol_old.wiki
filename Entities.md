@@ -1,2 +1,2 @@
 * [[Language]]
-* [[Lexical item]]
+* [[Lexeme]]
