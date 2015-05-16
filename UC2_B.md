@@ -1,9 +1,9 @@
 # Show entry details
 Extends: [[UC2]]
 
-## Show all lexical item data
+## Show all lexeme data
 1. User selects entry by ID or by slug
-2. System displays lexical item attributes ([[Lexical item]])
+2. System displays lexeme attributes ([[Lexeme]])
 
 ## Alternative scenarios
 
