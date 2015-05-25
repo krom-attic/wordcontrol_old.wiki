@@ -2,10 +2,6 @@
 [[Role: Dictionary editor]]  
 Goal: Edit dictionary data  
 
-## Common steps
-* User starts any of UC1_* scenarios
-* > Scenario
-
 ## Scenarios
 Name | Caption | Status
 -----|---------|-------
