@@ -11,7 +11,6 @@ Welcome to the Wordcontrol wiki!
 * [[F1]] Check permissions
 * [[F2]] Entry filtering
 * [[F3]] Entry listing
-* [[F4]] Dictionary editing
 
 ## Other
 * [[Roles]]
