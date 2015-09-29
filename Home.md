@@ -16,6 +16,7 @@ Welcome to the Wordcontrol wiki!
 ## Other
 * [[Roles]]
 * [[Entities]]
+* [[Permissions]]
 
 ## Templates
 [[Use case group template]]  
