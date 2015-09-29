@@ -8,7 +8,8 @@ Welcome to the Wordcontrol wiki!
 * [[UC4]] Registration and authentication
 
 ## Features
-* [[F0]] Check permissions
+* [[F1]] Check permissions
+* [[F2]] Entry filtering
 
 ## Other
 * [[Roles]]
