@@ -1,1 +1,0 @@
-So far only dictionary maintainer can edit a dictionary
