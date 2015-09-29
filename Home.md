@@ -10,6 +10,7 @@ Welcome to the Wordcontrol wiki!
 ## Features
 * [[F1]] Check permissions
 * [[F2]] Entry filtering
+* [[F3]] Entry listing
 
 ## Other
 * [[Roles]]
