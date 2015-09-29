@@ -2,7 +2,7 @@
 Extends: [[UC1]]
 
 ## Delete an entry
-1. User must have permissions ([[BR: Edit dictionary permissions]])
+1. User must have permissions
 1. User selects an entry to delete
 1. System marks entry as deleted
 
