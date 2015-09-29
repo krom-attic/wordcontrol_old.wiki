@@ -2,7 +2,7 @@
 Extends: [[UC1]]
 
 ## Create a new entry
-1. User must have permissions: [[F4]]
+1. User must have permissions
 1. User enters lexeme data ([[Lexeme]]) and submits it
 1. System saves the entry
 1. System displays saved entry
